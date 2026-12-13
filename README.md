@@ -18,8 +18,8 @@
     <h3>About Me</h3>
     <p>I am a Junior Cloud Engineer skilled in AWS, Linux, CI/CD basics, and networking concepts. 
        I have completed the AWS re/Start program and hold the OCI Foundations Associate certification.
-       I have 1 year 3 months of experience in a US healthcare process, which strengthened my communication, 
-       teamwork, problem solving, and attention to detail. I am have AWS Cloud Practitioner certification.</p>
+       I have 1.5 years of experience in a US healthcare process, which strengthened my communication, 
+       teamwork, problem solving, and attention to detail. I have AWS Cloud Practitioner certification.</p>
   </div>
 
   <div class="section">
