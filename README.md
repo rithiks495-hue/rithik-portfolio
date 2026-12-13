@@ -53,7 +53,7 @@
 
   <div class="section">
     <h3>Contact</h3>
-    <p>Email: <a href="mailto:rithiks495@gmail.com">rithiks495@gmail.com</a></p>
+    <p>Email: <a href="mailto:rithiks@gmail.com">rithiks@gmail.com</a></p>
     <p>GitHub: <a href="https://github.com/rithiks495-hue" target="_blank">github.com/rithiks495-hue</a></p>
   </div>
 
